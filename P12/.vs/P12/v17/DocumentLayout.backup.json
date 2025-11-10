@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-3\\P12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8A14B26-A358-4FC5-9B6B-E9004838FE49}|P12\\P12.vcxproj|C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-3\\P12\\P12\\P12.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E8A14B26-A358-4FC5-9B6B-E9004838FE49}|P12\\P12.vcxproj|solutionrelative:P12\\P12.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "P12.cpp",
+              "DocumentMoniker": "C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-3\\P12\\P12\\P12.cpp",
+              "RelativeDocumentMoniker": "P12\\P12.cpp",
+              "ToolTip": "C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-3\\P12\\P12\\P12.cpp*",
+              "RelativeToolTip": "P12\\P12.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T15:00:17.574Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
